@@ -1,1 +1,1 @@
-Week 1 - Setup, Introduction to Python, Git & GitHub
+### Week 1 - Setup, Introduction to Python, Git & GitHub

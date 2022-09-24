@@ -1,4 +1,4 @@
-### Week 1
+### Week 1 - Project Setup, Introduction to Java, Git & GitHub
 1. Install Java 18: https://youtu.be/izsFYNxcRkU
 2. Install IntelliJ IDE (Community Edition): https://youtu.be/-5kIt83ldk8
 3. Create a GitHub account

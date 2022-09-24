@@ -1,4 +1,4 @@
-Week 1 - Setup, Introduction to HTML, Git & GitHub
+###Week 1 - Setup, Introduction to HTML, Git & GitHub
 
 1. Install Visual Studio Code: https://youtu.be/fJEbVCrEMSE
 2. Create a GitHub account: https://github.com
